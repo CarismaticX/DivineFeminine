@@ -4,6 +4,9 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Index from "./pages/Index";
 import PeriodTracker from "./pages/PeriodTracker";
 import MentalHealth from "./pages/MentalHealth";
+import Nutrition from "./pages/Nutrition";
+import Exercise from "./pages/Exercise";
+import SOSPage from "./pages/SOSPage";
 
 const queryClient = new QueryClient();
 
@@ -23,6 +26,11 @@ function App() {
             path="/mental-health"
             element={<MentalHealth />}
           />
+
+           <Route path="/nutrition" element={<Nutrition />} />
+          <Route path="/exercise" element={<Exercise />} />
+          <Route path="/sos" element={<SOSPage />} />
+
         </Routes>
       </BrowserRouter>
     </QueryClientProvider>
