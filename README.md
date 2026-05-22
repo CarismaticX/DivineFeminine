@@ -1,10 +1,16 @@
 # 🌸 Divine Feminine – AI Powered Women’s Health Companion
 
-**Divine Feminine** is an AI-powered women’s health platform designed to provide a **holistic digital healthcare ecosystem** by combining cycle tracking, wellness monitoring, diagnostics, AI support, and healthcare accessibility in a single platform.
+**Divine Feminine** is an AI-powered women’s health platform designed to provide a **holistic digital healthcare ecosystem** by integrating cycle tracking, wellness monitoring, diagnostics, AI assistance, and healthcare accessibility into a unified experience.
 
-Our goal is to empower women with personalized insights, early awareness tools, and accessible healthcare support.
+The platform empowers women with personalized insights, awareness tools, and accessible healthcare support to help them make informed health decisions.
 
 > **“Understand your body. Predict patterns. Access care faster.”**
+
+---
+
+## 🌐 Live Demo
+
+🔗 https://divinefeminine-v9jg.onrender.com/
 
 ---
 
@@ -12,65 +18,65 @@ Our goal is to empower women with personalized insights, early awareness tools, 
 
 Women’s healthcare experiences are often fragmented across multiple applications and services.
 
-Most existing solutions focus only on **period tracking**, while important areas remain disconnected:
+Most existing solutions focus primarily on **period tracking**, while several critical areas remain disconnected:
 
 - Mental wellness support
 - Hormonal health awareness
 - PCOS screening
 - Nutrition guidance
 - Fitness recommendations
-- Medical accessibility
-- Secure health record management
+- Healthcare accessibility
+- Secure medical record management
 
-This fragmentation prevents users from gaining **complete insights into their health journey**.
+This fragmentation limits users from obtaining a **complete understanding of their health journey**.
 
 ---
 
 # 💡 Solution
 
-Divine Feminine creates a **centralized women’s health ecosystem** integrating:
+**Divine Feminine** creates a **centralized digital women’s healthcare ecosystem** by integrating:
 
 ✅ Cycle & fertility tracking  
 ✅ Mental wellness monitoring  
-✅ AI-powered health assistance  
-✅ PCOS & anemia awareness tools  
-✅ Exercise & nutrition guidance  
-✅ Doctor discovery system  
-✅ Secure medical record storage
+✅ AI-powered healthcare assistance  
+✅ PCOS & anemia awareness systems  
+✅ Nutrition & exercise guidance  
+✅ Doctor discovery platform  
+✅ Secure medical record management
 
-The platform bridges the gap between **tracking, diagnostics, and healthcare access**.
+The platform bridges the gap between **tracking, diagnostics, wellness, and healthcare access**.
 
 ---
 
-# ✨ Features
+# ✨ Key Features
 
 ## 🌸 Period & Cycle Tracker
 
-Track reproductive health through:
+Track reproductive health with:
 
 - Period logging
 - Cycle prediction
 - Fertility window estimation
-- Phase detection:
-  - Menstrual
-  - Follicular
-  - Ovulation
-  - Luteal
+- Cycle phase tracking:
+  - Menstrual Phase
+  - Follicular Phase
+  - Ovulation Phase
+  - Luteal Phase
 
-Interactive dashboards help users understand hormonal patterns.
+Interactive dashboards help users understand hormonal patterns and cycle trends.
 
 ---
 
 ## 🧠 Mental Wellness Hub
 
-Monitor emotional well-being using:
+Monitor emotional and mental well-being through:
 
 - Mood tracking
-- Stress logging
+- Stress monitoring
 - Journal entries
 - Emotional pattern insights
 
-Helps users identify relationships between **hormones, mood, and energy levels**.
+Helps identify relationships between **hormones, mood, stress, and energy levels**.
 
 ---
 
@@ -79,55 +85,55 @@ Helps users identify relationships between **hormones, mood, and energy levels**
 24/7 AI support for:
 
 - Health guidance
-- Mental wellness conversations
-- Self-care suggestions
-- Lifestyle recommendations
+- Wellness assistance
+- Lifestyle suggestions
+- Self-care recommendations
 - Women’s health awareness
 
 ---
 
 ## 🥗 Nutrition Planner
 
-Personalized nutritional support:
+Personalized nutrition support featuring:
 
-- Iron-rich meal recommendations
-- Hydration reminders
+- Iron-rich diet recommendations
+- Hydration tracking
 - Hormonal balance nutrition
-- Cycle-phase nutrition insights
+- Cycle-based dietary guidance
 
 ---
 
 ## 🏃 Exercise & Yoga Module
 
-Smart exercise recommendations:
+Smart fitness recommendations including:
 
 - Menstrual-friendly workouts
 - Yoga guidance
 - Energy-based exercise plans
-- Cycle-phase fitness adaptation
+- Cycle-adaptive fitness routines
 
 ---
 
 ## 🧬 PCOS Risk Checker
 
-Early awareness system helping users:
+Early awareness tool allowing users to:
 
 - Log symptoms
-- Assess risk indicators
+- Evaluate risk indicators
 - Understand potential warning signs
 
-Encourages early consultation and awareness.
+Promotes early awareness and professional consultation.
 
 ---
 
 ## 💊 Anemia Scanner
 
-An anemia awareness tool providing:
+An anemia awareness module providing:
 
-- Symptom assessment
-- Fatigue tracking
+- Symptom evaluation
+- Fatigue monitoring
 - Iron deficiency insights
-- Nutrition suggestions
+- Nutritional recommendations
 
 ---
 
@@ -140,13 +146,13 @@ Locate healthcare professionals including:
 - Nutritionists
 - Mental health specialists
 
-Bridges digital health tracking with professional care.
+Bridging digital health tracking with professional care access.
 
 ---
 
 ## 📂 Health Wallet
 
-Secure medical document storage:
+Secure storage system for medical documents:
 
 - Prescriptions
 - Blood reports
@@ -157,25 +163,25 @@ Secure medical document storage:
 
 ## 🚨 Emergency SOS
 
-Quick emergency assistance access system.
+Quick-access emergency assistance module for urgent situations.
 
 ---
 
 # 🧠 AI Driven Insights
 
-Divine Feminine generates personalized insights using tracked health data:
+Divine Feminine generates personalized health insights using tracked data:
 
 - Cycle predictions
 - Fertility awareness
-- Stress analysis
+- Symptom trend analysis
+- Stress insights
 - Wellness recommendations
-- Symptom trends
 
 ---
 
 # 🛠 Tech Stack
 
-### Frontend
+## Frontend
 
 - React.js
 - TypeScript
@@ -184,37 +190,41 @@ Divine Feminine generates personalized insights using tracked health data:
 - React Leaflet
 - Lucide Icons
 
-### Backend
+## Backend
 
 - Node.js
 - Express.js
 
-### Database
+## Database
 
 - MongoDB
 
-### AI Layer
+## AI Layer
 
 - AI Wellness Assistant
 - Health Insight Engine
 
 ---
 
-# 🏗 Architecture
+# 🏗 System Architecture
 
-Frontend (React + Tailwind)
+```text
+Frontend Layer
+(React + Tailwind CSS)
 
-↓
+        ↓
 
-API Layer (Node + Express)
+API Layer
+(Node.js + Express)
 
-↓
+        ↓
 
 AI & Health Processing Layer
 
-↓
+        ↓
 
 MongoDB Database
+```
 
 ---
 
@@ -222,10 +232,10 @@ MongoDB Database
 
 - Dashboard
 - Period Tracker
-- Mental Health Journal
-- AI Assistant
-- Exercise & Yoga
-- PCOS Checker
+- Mental Wellness Journal
+- AI Wellness Assistant
+- Exercise & Yoga Module
+- PCOS Risk Checker
 - Anemia Scanner
 - Doctor Finder
 - Health Wallet
@@ -237,15 +247,21 @@ MongoDB Database
 
 - Wearable device integration
 - AI predictive diagnostics
-- OCR medical report analysis
+- OCR-based medical report analysis
 - Telemedicine integration
 - Personalized hormone analytics
 - Multilingual support
 
 ---
 
-# 👥 Team
+# 👥 Team Vision
 
-Built with the vision of creating a **complete digital health companion for women**.
+Built with the vision of creating a **complete digital healthcare companion for women**, combining awareness, wellness, diagnostics, and accessibility into one integrated ecosystem.
 
-🌸 Divine Feminine
+🌸 **Divine Feminine**
+
+---
+
+# 📜 License
+
+This project is licensed under the MIT License.
