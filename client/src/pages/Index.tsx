@@ -23,7 +23,8 @@ import axios from "axios";
 
 import heroBg from "@/assets/hero-bg.jpg";
 
-const API = "http://localhost:5000/api/cycles";
+const API =
+  "https://divinefeminine-backend.onrender.com/api/cycles";
 
 const features = [
   { icon: <Heart size={22} />, title: "Period Tracker", desc: "Track cycles", path: "/period", gradient: "gradient-terra" },

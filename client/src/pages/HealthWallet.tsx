@@ -5,7 +5,8 @@ import PageHeader from "../components/shared/PageHeader";
 import { motion } from "framer-motion";
 import { FileText, Lock, Plus, Download } from "lucide-react";
 
-const API = "http://localhost:5000/api/health";
+const API =
+  "https://divinefeminine-backend.onrender.com/api/health";
 
 interface HealthRecord {
   _id: string
@@ -265,7 +266,7 @@ const HealthWallet = () => {
                 </div>
 
                 <a
-                  href={`http://localhost:5000/uploads/${record.fileUrl}`}
+                  href={`https://divinefeminine-backend.onrender.com/uploads/${record.fileUrl}`}
                   target="_blank"
                 >
                   <Download size={16}/>

@@ -57,10 +57,13 @@ const scanImage = async (file: File) => {
   try {
     setLoading(true);
 
-    const res = await fetch("http://localhost:5000/api/anemia/scan", {
-      method: "POST",
-      body: formData,
-    });
+    const res = await fetch(
+      "https://divinefeminine-backend.onrender.com/api/anemia/scan",
+      {
+        method: "POST",
+        body: formData,
+      }
+    );
 
     const data: ScanResult = await res.json();
 

@@ -54,8 +54,11 @@ const MentalHealth = () => {
   const [loading, setLoading] = useState(false);
   const chatEndRef = useRef<HTMLDivElement>(null);
 
-  const JOURNAL_API = "http://localhost:5000/api/journal";
-  const CHAT_API = "http://localhost:5000/api/chat";
+  const JOURNAL_API =
+  "https://divinefeminine-backend.onrender.com/api/journal";
+
+const CHAT_API =
+  "https://divinefeminine-backend.onrender.com/api/chat";
 
   const fetchJournals = async () => {
     try {

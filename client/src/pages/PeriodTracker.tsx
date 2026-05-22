@@ -33,7 +33,8 @@ const PeriodTracker = () => {
   const [length, setLength] = useState(28);
   const [status, setStatus] = useState("Normal");
 
-  const API = "http://localhost:5000/api/cycles";
+  const API =
+  "https://divinefeminine-backend.onrender.com/api/cycles";
 
   // Fetch cycles
   const fetchCycles = async () => {
